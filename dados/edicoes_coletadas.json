@@ -574,5 +574,21 @@
     "atos_extraidos": false,
     "analise_de_exclusao_digital": "nao_realizada",
     "validacao_cientifica": "pendente"
+  },
+  {
+    "municipio_ibge": "3550308",
+    "data_edicao": "2026-12-28",
+    "numero_edicao_interno": "15797",
+    "url_fonte_listagem": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_controlador.php?acao=diario_aberto&formato=A",
+    "url_download_json": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_controlador.php?acao=edicao_download&dta=28%2F12%2F2026&formato=json&numEdicao=15797",
+    "sha256_conteudo": "99b9d29450f43eae0a2642aefb786112195beb88fdf1ec06353c97d013ae3908",
+    "bytes_conteudo": 10852311,
+    "formato_json_validado": "json_unico_ponto_virgula_final",
+    "blocos_json_validados": 1,
+    "data_coleta_utc": "2026-12-28T23:03:41+00:00",
+    "tipo_registro": "metadados_edicao_oficial",
+    "atos_extraidos": false,
+    "analise_de_exclusao_digital": "nao_realizada",
+    "validacao_cientifica": "pendente"
   }
 ]
